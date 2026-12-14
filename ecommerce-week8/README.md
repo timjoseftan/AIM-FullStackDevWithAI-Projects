@@ -19,7 +19,7 @@ Pages
 
 • Product Listing — shows products coming from a public api(https://fakestoreapi.com/products/) thats show product category, image, name, and price
 
-• Product Detail — shows product category, image, name, price, review rating, and description (from https://fakestoreapi.com/products/<id>)
+• Product Detail — shows product category, image, name, price, review rating, and description (from https://fakestoreapi.com/products/id)
 
 • Cart — shows producst added in the cart, quantity of each product, order summary (subtotal,shipping fee and total price)
 
